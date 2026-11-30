@@ -23,7 +23,7 @@ def typ ():
             print(pokemon["name"][f])
             y.append(pokemon["name"][f])
         return y
-#typ()
+typ()
 #I added random [] by accident
 
 def lettero ():
@@ -37,7 +37,7 @@ def lettero ():
                 a.append(pokemon["name"])
         except KeyError:
             continue
-        
+    print(a)
     return a
 lettero()
 
