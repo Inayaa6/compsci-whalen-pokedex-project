@@ -11,35 +11,46 @@ def lang ():
     for pokemon in data:
         print(pokemon["name"][language])
     return x
+language=lang()
 lang()
 
 def typ ():
     type = input("What type of pokemon would you like? ")
     y=[]
     f=lang()
-    type = type.capitalize()
+    type=type.capitalize()
     for pokemon in data:
         if type in pokemon["type"]:
             print(pokemon["name"][f])
             y.append(pokemon["name"][f])
-        return y
+y=typ()
 typ()
 #I added random [] by accident
 
 def lettero ():
-    let1 = input("Type the first letter of the pokemon you want ")  
+    let1 = input("Type the letters in the name of the pokemon you want ")  
     a = []
+    f=lang()
     let1.upper()
     for pokemon in data:
         try:
-            if let1 in pokemon["name"][0]:
-                print(pokemon["name"])
-                a.append(pokemon["name"])
+            if let1 in pokemon["name"][f]:
+                print(pokemon["name"][f])
+                a.append(pokemon["name"][f])
         except KeyError:
             continue
     print(a)
-    return a
 lettero()
+
+def moves():
+    name = input("Please type the name of the pokemon whoose moves you would like to see ")
+    b = []
+    f=lang()
+    y=typ()
+    name=name.lower()
+    for moves in moves_data:
+    if y in move_data["ename"]:
+        print
 
 """ def practice():
     users = [
