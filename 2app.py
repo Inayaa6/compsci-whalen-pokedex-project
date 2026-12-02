@@ -39,18 +39,22 @@ def lettero ():
                 a.append(pokemon["name"][f])
         except KeyError:
             continue
+    if a == []:
+        print("nothing found")
     print(a)
 lettero()
 
-def moves():
+def mov():
     name = input("Please type the name of the pokemon whoose moves you would like to see ")
     b = []
-    f=lang()
     y=typ()
     name=name.lower()
-    for moves in moves_data:
-    if y in move_data["ename"]:
-        print
+    for ability in move_data:
+        if y in ability["type"]:
+            print(f"ename")
+            b.append(f"ename")
+    print(b)
+mov()
 
 """ def practice():
     users = [
