@@ -11,8 +11,8 @@ def lang ():
     for pokemon in data:
         print(pokemon["name"][language])
     return x
-language=lang()
-lang()
+#language=lang()
+#lang()
 
 def typ ():
     type = input("What type of pokemon would you like? ")
@@ -23,8 +23,8 @@ def typ ():
         if type in pokemon["type"]:
             print(pokemon["name"][f])
             y.append(pokemon["name"][f])
-y=typ()
-typ()
+#y=typ()
+#typ()
 #I added random [] by accident
 
 def lettero ():
@@ -42,17 +42,16 @@ def lettero ():
     if a == []:
         print("nothing found")
     print(a)
-lettero()
+#lettero()
 
 def mov():
-    name = input("Please type the name of the pokemon whoose moves you would like to see ")
+    name = input("Please type the type of the pokemon whoose moves you would like to see ")
     b = []
-    y=typ()
-    name=name.lower()
+    name=name.capitalize()
     for ability in move_data:
-        if y in ability["type"]:
-            print(f"ename")
-            b.append(f"ename")
+        if name in ability["type"]:
+            print(ability["ename"])
+            b.append(ability["ename"])
     print(b)
 mov()
 
