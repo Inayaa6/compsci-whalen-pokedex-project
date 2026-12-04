@@ -1,4 +1,4 @@
-import json
+""" import json
 pokedex = open("./pokedex.json", encoding="utf8")
 data = json.load(pokedex)
 moves = open("./moves.json", encoding = "utf8")
@@ -53,7 +53,10 @@ def mov():
             print(ability["ename"])
             b.append(ability["ename"])
     print(b)
-mov()
+mov() """
+
+
+######## I AM DONEEEEEEEEEEEEE!!!!!!!! YAAAAAAYYYYYYYYYYYYYHYYYYYYHYY
 
 """ def practice():
     users = [
